@@ -1,0 +1,28 @@
+# Python 환경 및 캐시
+.venv/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# 개인 편집기 설정
+.vscode/
+
+# 실행 결과와 임시파일
+outputs/
+tmp/
+*.sqlite*
+
+# 참고자료
+참고자료/
+OHT참고논문 Model/
+
+# Excel 및 문서 원본
+*.xlsx
+*.xls
+*.pdf
+*.docx
+
+# 환경변수·비밀정보
+.env
+.env.*
